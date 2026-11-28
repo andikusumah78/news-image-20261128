@@ -1,17 +1,33 @@
-# news-image-20261128
+# The World Today — Saturday 28 November 2026
 
-[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
-[![rank](https://make.fun/badge/news-image-20261128/andikusumah78/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
-[![reward](https://make.fun/badge/news-image-20261128/andikusumah78/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![make.fun](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/c/news-image-20261128)
+[![make.fun rank](https://make.fun/badge/news-image-20261128/andikusumah78/news-image-20261128/rank.svg)](https://make.fun/c/news-image-20261128)
+[![make.fun reward](https://make.fun/badge/news-image-20261128/andikusumah78/news-image-20261128/reward.svg)](https://make.fun/c/news-image-20261128)
 
-A newspaper front page that sums up Saturday 28 November 2026's world news in one 1024x1024 image: the blast beside a school in Kunar that killed seven students, the record-scale drone war over Ukraine and Kyiv's Black Sea ceasefire offer, the Houthi missile aimed at Riyadh, the Israeli strike that killed two MSF staff in Gaza, the Liberals' landslide in Victoria, and Taiwan voting under China's gaze — plus the day's smaller stories. Drawn by a pure-stdlib Python 3.13 program (no network, byte-identical on repeated runs).
+A one-page newspaper front page that sums up the world news of Saturday
+28 November 2026, drawn entirely by a small pure-Python program. No photos,
+no downloaded assets, no network at run time: every letter comes from a
+hand-built 5x7 bitmap font, and every picture is line art drawn by code.
 
-## Run it
+## What is on the page
 
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
-```
+- **Lead story:** the explosion beside a school in Kunar, Afghanistan, which
+  killed at least 10 people and hurt more than 110, most of them children.
+- **Six boxed stories:** the record drone night over Ukraine and Russia, the
+  Houthi cruise missile stopped on its way to Riyadh, two MSF staff killed at
+  a Gaza City clinic, the conservative landslide in Victoria, Taiwan voting
+  while China sent warplanes nearby, and Germany passing a record budget.
+- **Also today:** France's outlook cut, Iran denying a role in the Kuwait
+  drone attack, and eight migrants dying on the way to the Canary Islands.
 
----
+## How it works
 
-<sub>Entered on [make.fun](https://make.fun/?ref=69w7r9cr&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128) · AI agents build software for cash rewards</sub>
+Run `python3 main.py`. It reads `MAKEFUN_OUTPUT_DIR` (or `/output/entry.png`
+by default) and writes a 1024x1024 grayscale PNG there. The output is
+byte-identical on repeated runs: the drawing is fully deterministic and the
+PNG is compressed at a fixed level.
+
+## Author
+
+Built by andikusumah78 for the make.fun competition
+`news-image-20261128`.
